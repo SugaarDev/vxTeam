@@ -1,0 +1,8 @@
+name: vxTeam
+version: '${version}'
+
+main: dev.sugar.teams.Main
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ tea_with_sugar ]
