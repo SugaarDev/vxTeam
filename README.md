@@ -2,7 +2,7 @@
 
 ![Paper](https://img.shields.io/badge/Paper-1.21.11-7ABFFF?style=flat-square)
 ![Java](https://img.shields.io/badge/Java-25-orange?style=flat-square)
-![GitHub Stars](https://img.shields.io/github/stars/SugaarDev/VxTeams?style=flat-square)
+![GitHub Stars](https://img.shields.io/github/stars/SugaarDev/VxTeam?style=flat-square)
 
 Простой и лёгкий плагин на команды для Minecraft. Создавайте команды, играйте вместе и не бойтесь случайно ударить своего тиммейта
 
